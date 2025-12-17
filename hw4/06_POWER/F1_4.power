@@ -1,0 +1,152 @@
+****************************************
+Report : Time Based Power
+Design : IOTDF
+Version: U-2022.12
+Date   : Sat Nov 15 21:04:34 2025
+****************************************
+
+
+
+  Attributes
+  ----------
+      i  -  Including register clock pin internal power
+      u  -  User defined power group
+
+                        Internal  Switching  Leakage    Total
+Power Group             Power     Power      Power      Power   (     %)  Attrs
+--------------------------------------------------------------------------------
+clock_network              0.0000    0.0000    0.0000    0.0000 ( 0.00%)  i
+register                   0.0000    0.0000    0.0000    0.0000 ( 0.00%)  
+combinational           4.271e-04 3.849e-04 6.443e-06 8.185e-04 (63.66%)  
+sequential              4.226e-04 3.994e-05 4.653e-06 4.672e-04 (36.34%)  
+memory                     0.0000    0.0000    0.0000    0.0000 ( 0.00%)  
+io_pad                     0.0000    0.0000    0.0000    0.0000 ( 0.00%)  
+black_box                  0.0000    0.0000    0.0000    0.0000 ( 0.00%)  
+
+  Net Switching Power  = 4.249e-04   (33.05%)
+  Cell Internal Power  = 8.497e-04   (66.09%)
+  Cell Leakage Power   = 1.110e-05   ( 0.86%)
+                         ---------
+Total Power            = 1.286e-03  (100.00%)
+
+X Transition Power     = 2.053e-07
+Glitching Power        =    0.0000
+
+Peak Power             =    0.1503
+Peak Time              =  8466.001
+
+1
+****************************************
+Report : Time Based Power
+Design : IOTDF
+Version: U-2022.12
+Date   : Sat Nov 15 21:04:46 2025
+****************************************
+
+
+
+  Attributes
+  ----------
+      i  -  Including register clock pin internal power
+      u  -  User defined power group
+
+                        Internal  Switching  Leakage    Total
+Power Group             Power     Power      Power      Power   (     %)  Attrs
+--------------------------------------------------------------------------------
+clock_network              0.0000    0.0000    0.0000    0.0000 ( 0.00%)  i
+register                   0.0000    0.0000    0.0000    0.0000 ( 0.00%)  
+combinational           4.206e-04 3.766e-04 6.443e-06 8.036e-04 (63.31%)  
+sequential              4.211e-04 3.995e-05 4.653e-06 4.657e-04 (36.69%)  
+memory                     0.0000    0.0000    0.0000    0.0000 ( 0.00%)  
+io_pad                     0.0000    0.0000    0.0000    0.0000 ( 0.00%)  
+black_box                  0.0000    0.0000    0.0000    0.0000 ( 0.00%)  
+
+  Net Switching Power  = 4.166e-04   (32.82%)
+  Cell Internal Power  = 8.416e-04   (66.31%)
+  Cell Leakage Power   = 1.110e-05   ( 0.87%)
+                         ---------
+Total Power            = 1.269e-03  (100.00%)
+
+X Transition Power     = 2.053e-07
+Glitching Power        =    0.0000
+
+Peak Power             =    0.1495
+Peak Time              =  1554.000
+
+1
+****************************************
+Report : Time Based Power
+Design : IOTDF
+Version: U-2022.12
+Date   : Sat Nov 15 21:04:48 2025
+****************************************
+
+
+
+  Attributes
+  ----------
+      i  -  Including register clock pin internal power
+      u  -  User defined power group
+
+                        Internal  Switching  Leakage    Total
+Power Group             Power     Power      Power      Power   (     %)  Attrs
+--------------------------------------------------------------------------------
+clock_network              0.0000    0.0000    0.0000    0.0000 ( 0.00%)  i
+register                   0.0000    0.0000    0.0000    0.0000 ( 0.00%)  
+combinational           7.380e-05 1.036e-04 6.443e-06 1.839e-04 (23.62%)  
+sequential              5.543e-04 3.566e-05 4.653e-06 5.946e-04 (76.38%)  
+memory                     0.0000    0.0000    0.0000    0.0000 ( 0.00%)  
+io_pad                     0.0000    0.0000    0.0000    0.0000 ( 0.00%)  
+black_box                  0.0000    0.0000    0.0000    0.0000 ( 0.00%)  
+
+  Net Switching Power  = 1.393e-04   (17.89%)
+  Cell Internal Power  = 6.281e-04   (80.68%)
+  Cell Leakage Power   = 1.110e-05   ( 1.43%)
+                         ---------
+Total Power            = 7.785e-04  (100.00%)
+
+X Transition Power     = 1.571e-08
+Glitching Power        =    0.0000
+
+Peak Power             =    0.2433
+Peak Time              =   882.000
+
+1
+****************************************
+Report : Time Based Power
+Design : IOTDF
+Version: U-2022.12
+Date   : Sat Nov 15 21:04:51 2025
+****************************************
+
+
+
+  Attributes
+  ----------
+      i  -  Including register clock pin internal power
+      u  -  User defined power group
+
+                        Internal  Switching  Leakage    Total
+Power Group             Power     Power      Power      Power   (     %)  Attrs
+--------------------------------------------------------------------------------
+clock_network              0.0000    0.0000    0.0000    0.0000 ( 0.00%)  i
+register                   0.0000    0.0000    0.0000    0.0000 ( 0.00%)  
+combinational           1.905e-04 1.986e-04 6.443e-06 3.955e-04 (37.77%)  
+sequential              5.824e-04 6.448e-05 4.653e-06 6.516e-04 (62.23%)  
+memory                     0.0000    0.0000    0.0000    0.0000 ( 0.00%)  
+io_pad                     0.0000    0.0000    0.0000    0.0000 ( 0.00%)  
+black_box                  0.0000    0.0000    0.0000    0.0000 ( 0.00%)  
+
+  Net Switching Power  = 2.631e-04   (25.13%)
+  Cell Internal Power  = 7.729e-04   (73.81%)
+  Cell Leakage Power   = 1.110e-05   ( 1.06%)
+                         ---------
+Total Power            = 1.047e-03  (100.00%)
+
+X Transition Power     = 1.308e-07
+Glitching Power        =    0.0000
+
+Peak Power             =    0.2255
+Peak Time              =  4524.000
+
+1

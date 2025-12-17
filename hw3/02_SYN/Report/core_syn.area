@@ -1,0 +1,80 @@
+ 
+****************************************
+Report : area
+Design : core
+Version: U-2022.12
+Date   : Sat Oct 25 22:43:34 2025
+****************************************
+
+Library(s) Used:
+
+    slow (File: /home/raid7_2/course/cvsd/CBDK_IC_Contest/CIC/SynopsysDC/db/slow.db)
+    sram_512x8 (File: /home/raid7_1/user14/r14059/1141_hw3/sram_512x8/sram_512x8_slow_syn.db)
+
+Number of ports:                         1417
+Number of nets:                         20350
+Number of cells:                        17480
+Number of combinational cells:          12660
+Number of sequential cells:              4770
+Number of macros/black boxes:               8
+Number of buf/inv:                       1893
+Number of references:                     202
+
+Combinational area:             148853.493270
+Buf/Inv area:                    11177.378951
+Noncombinational area:          145723.485971
+Macro/Black Box area:           247583.093750
+Net Interconnect area:         1991510.423920
+
+Total cell area:                542160.072991
+Total area:                    2533670.496911
+
+Hierarchical area distribution
+------------------------------
+
+                                  Global cell area                 Local cell area
+                                  --------------------  ------------------------------------- 
+Hierarchical cell                 Absolute     Percent  Combi-       Noncombi-    Black-
+                                  Total        Total    national     national     boxes        Design
+--------------------------------  -----------  -------  -----------  -----------  -----------  ----------------------------------------------------------
+core                              542160.0730    100.0   61430.6032   91926.0895  247583.0938  core
+conv_0/mult_0_inst                  3829.3344      0.7    2352.5964    1476.7380       0.0000  Convolution_3x3_3_DW02_mult_3_stage_8_DW02_mult_3_stage_35
+conv_0/mult_1_inst                  3881.9538      0.7    2374.6626    1507.2912       0.0000  Convolution_3x3_3_DW02_mult_3_stage_7_DW02_mult_3_stage_34
+conv_0/mult_2_inst                  3831.0318      0.7    2330.5302    1500.5016       0.0000  Convolution_3x3_3_DW02_mult_3_stage_6_DW02_mult_3_stage_33
+conv_0/mult_3_inst                  4024.5354      0.7    2578.3506    1446.1848       0.0000  Convolution_3x3_3_DW02_mult_3_stage_5_DW02_mult_3_stage_32
+conv_0/mult_4_inst                  3859.8876      0.7    2372.9652    1486.9224       0.0000  Convolution_3x3_3_DW02_mult_3_stage_4_DW02_mult_3_stage_31
+conv_0/mult_5_inst                  4099.2210      0.8    2815.9866    1283.2344       0.0000  Convolution_3x3_3_DW02_mult_3_stage_3_DW02_mult_3_stage_30
+conv_0/mult_6_inst                  4073.7600      0.8    2469.7170    1604.0430       0.0000  Convolution_3x3_3_DW02_mult_3_stage_2_DW02_mult_3_stage_29
+conv_0/mult_7_inst                  3863.2824      0.7    2332.2276    1531.0548       0.0000  Convolution_3x3_3_DW02_mult_3_stage_1_DW02_mult_3_stage_28
+conv_0/mult_8_inst                  3819.1500      0.7    2255.8446    1563.3054       0.0000  Convolution_3x3_3_DW02_mult_3_stage_0_DW02_mult_3_stage_27
+conv_1/mult_0_inst                  3944.7576      0.7    2454.4404    1490.3172       0.0000  Convolution_3x3_2_DW02_mult_3_stage_8_DW02_mult_3_stage_26
+conv_1/mult_1_inst                  3820.8474      0.7    2374.6626    1446.1848       0.0000  Convolution_3x3_2_DW02_mult_3_stage_7_DW02_mult_3_stage_25
+conv_1/mult_2_inst                  3817.4526      0.7    2323.7406    1493.7120       0.0000  Convolution_3x3_2_DW02_mult_3_stage_6_DW02_mult_3_stage_24
+conv_1/mult_3_inst                  3929.4810      0.7    2389.9392    1539.5418       0.0000  Convolution_3x3_2_DW02_mult_3_stage_5_DW02_mult_3_stage_23
+conv_1/mult_4_inst                  3936.2706      0.7    2437.4664    1498.8042       0.0000  Convolution_3x3_2_DW02_mult_3_stage_4_DW02_mult_3_stage_22
+conv_1/mult_5_inst                  3893.8356      0.7    2406.9132    1486.9224       0.0000  Convolution_3x3_2_DW02_mult_3_stage_3_DW02_mult_3_stage_21
+conv_1/mult_6_inst                  4014.3510      0.7    2490.0858    1524.2652       0.0000  Convolution_3x3_2_DW02_mult_3_stage_2_DW02_mult_3_stage_20
+conv_1/mult_7_inst                  3966.8238      0.7    2474.8092    1492.0146       0.0000  Convolution_3x3_2_DW02_mult_3_stage_1_DW02_mult_3_stage_19
+conv_1/mult_8_inst                  4097.5236      0.8    2501.9676    1595.5560       0.0000  Convolution_3x3_2_DW02_mult_3_stage_0_DW02_mult_3_stage_18
+conv_2/mult_0_inst                  3873.4668      0.7    2354.2938    1519.1730       0.0000  Convolution_3x3_1_DW02_mult_3_stage_8_DW02_mult_3_stage_17
+conv_2/mult_1_inst                  3992.2848      0.7    2566.4688    1425.8160       0.0000  Convolution_3x3_1_DW02_mult_3_stage_7_DW02_mult_3_stage_16
+conv_2/mult_2_inst                  4012.6537      0.7    2479.9014    1532.7522       0.0000  Convolution_3x3_1_DW02_mult_3_stage_6_DW02_mult_3_stage_15
+conv_2/mult_3_inst                  3904.0200      0.7    2401.8210    1502.1990       0.0000  Convolution_3x3_1_DW02_mult_3_stage_5_DW02_mult_3_stage_14
+conv_2/mult_4_inst                  3842.9136      0.7    2342.4120    1500.5016       0.0000  Convolution_3x3_1_DW02_mult_3_stage_4_DW02_mult_3_stage_13
+conv_2/mult_5_inst                  3749.5566      0.7    2335.6224    1413.9342       0.0000  Convolution_3x3_1_DW02_mult_3_stage_3_DW02_mult_3_stage_12
+conv_2/mult_6_inst                  4046.6016      0.7    2554.5870    1492.0146       0.0000  Convolution_3x3_1_DW02_mult_3_stage_2_DW02_mult_3_stage_11
+conv_2/mult_7_inst                  3871.7694      0.7    2357.6886    1514.0808       0.0000  Convolution_3x3_1_DW02_mult_3_stage_1_DW02_mult_3_stage_10
+conv_2/mult_8_inst                  4107.7080      0.8    2622.4830    1485.2250       0.0000  Convolution_3x3_1_DW02_mult_3_stage_0_DW02_mult_3_stage_9
+conv_3/mult_0_inst                  3885.3486      0.7    2400.1236    1485.2250       0.0000  Convolution_3x3_0_DW02_mult_3_stage_8
+conv_3/mult_1_inst                  3666.3840      0.7    2254.1472    1412.2368       0.0000  Convolution_3x3_0_DW02_mult_3_stage_7
+conv_3/mult_2_inst                  3975.3108      0.7    2466.3222    1508.9886       0.0000  Convolution_3x3_0_DW02_mult_3_stage_6
+conv_3/mult_3_inst                  3876.8616      0.7    2332.2276    1544.6340       0.0000  Convolution_3x3_0_DW02_mult_3_stage_5
+conv_3/mult_4_inst                  3987.1926      0.7    2474.8092    1512.3834       0.0000  Convolution_3x3_0_DW02_mult_3_stage_4
+conv_3/mult_5_inst                  3834.4266      0.7    2378.0574    1456.3692       0.0000  Convolution_3x3_0_DW02_mult_3_stage_3
+conv_3/mult_6_inst                  3985.4952      0.7    2457.8352    1527.6600       0.0000  Convolution_3x3_0_DW02_mult_3_stage_2
+conv_3/mult_7_inst                  3988.8900      0.7    2481.5988    1507.2912       0.0000  Convolution_3x3_0_DW02_mult_3_stage_1
+conv_3/mult_8_inst                  3915.9018      0.7    2425.5846    1490.3172       0.0000  Convolution_3x3_0_DW02_mult_3_stage_0
+--------------------------------  -----------  -------  -----------  -----------  -----------  ----------------------------------------------------------
+Total                                                   148853.4933  145723.4860  247583.0938
+
+1

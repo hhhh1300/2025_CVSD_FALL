@@ -1,0 +1,225 @@
+Information: Updating design information... (UID-85)
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 5
+Design : core
+Version: U-2022.12
+Date   : Sat Oct 25 22:43:34 2025
+****************************************
+
+Operating Conditions: slow   Library: slow
+Wire Load Model Mode: top
+
+  Startpoint: conv_1/data_window_reg_reg[5][6]
+              (rising edge-triggered flip-flop clocked by i_clk)
+  Endpoint: conv_1/mult_5_inst/mult_98/U181/i_clk_r_REG53_S1
+            (rising edge-triggered flip-flop clocked by i_clk)
+  Path Group: i_clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  core               tsmc13_wl10           slow
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock i_clk (rise edge)                                 0.00       0.00
+  clock network delay (ideal)                             0.50       0.50
+  conv_1/data_window_reg_reg[5][6]/CK (DFFRX2)            0.00       0.50 r
+  conv_1/data_window_reg_reg[5][6]/Q (DFFRX2)             0.50       1.00 r
+  conv_1/mult_5_inst/A[6] (Convolution_3x3_2_DW02_mult_3_stage_3_DW02_mult_3_stage_21)
+                                                          0.00       1.00 r
+  conv_1/mult_5_inst/U48/Y (CLKINVX1)                     0.36       1.36 f
+  conv_1/mult_5_inst/U14/Y (OAI2BB2XL)                    0.78       2.14 r
+  conv_1/mult_5_inst/U140/Y (OAI22X1)                     0.33       2.48 f
+  conv_1/mult_5_inst/U22/S (ADDFX2)                       0.55       3.03 f
+  conv_1/mult_5_inst/mult_98/U181/i_clk_r_REG53_S1/D (DFFQX1)
+                                                          0.00       3.03 f
+  data arrival time                                                  3.03
+
+  clock i_clk (rise edge)                                 2.90       2.90
+  clock network delay (ideal)                             0.50       3.40
+  clock uncertainty                                      -0.10       3.30
+  conv_1/mult_5_inst/mult_98/U181/i_clk_r_REG53_S1/CK (DFFQX1)
+                                                          0.00       3.30 r
+  library setup time                                     -0.27       3.03
+  data required time                                                 3.03
+  --------------------------------------------------------------------------
+  data required time                                                 3.03
+  data arrival time                                                 -3.03
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.00
+
+
+  Startpoint: conv_0/weight_reg_reg[8][1]
+              (rising edge-triggered flip-flop clocked by i_clk)
+  Endpoint: conv_2/mult_8_inst/mult_98/i_clk_r_REG79_S1
+            (rising edge-triggered flip-flop clocked by i_clk)
+  Path Group: i_clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  core               tsmc13_wl10           slow
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock i_clk (rise edge)                                 0.00       0.00
+  clock network delay (ideal)                             0.50       0.50
+  conv_0/weight_reg_reg[8][1]/CK (DFFRX4)                 0.00       0.50 r
+  conv_0/weight_reg_reg[8][1]/Q (DFFRX4)                  0.50       1.00 f
+  U5372/Y (BUFX12)                                        0.18       1.17 f
+  conv_2/mult_8_inst/B[1] (Convolution_3x3_1_DW02_mult_3_stage_0_DW02_mult_3_stage_9)
+                                                          0.00       1.17 f
+  conv_2/mult_8_inst/U57/Y (BUFX16)                       0.17       1.34 f
+  conv_2/mult_8_inst/U38/Y (INVX16)                       0.10       1.44 r
+  conv_2/mult_8_inst/U110/Y (AOI2BB2X4)                   0.23       1.67 r
+  conv_2/mult_8_inst/U36/Y (INVX12)                       0.17       1.84 f
+  conv_2/mult_8_inst/U102/Y (NOR2X8)                      0.22       2.06 r
+  conv_2/mult_8_inst/U23/Y (INVX6)                        0.13       2.19 f
+  conv_2/mult_8_inst/U162/Y (AOI2BB2X1)                   0.31       2.50 f
+  conv_2/mult_8_inst/U76/S (ADDFX2)                       0.56       3.07 f
+  conv_2/mult_8_inst/U163/Y (INVX3)                       0.09       3.15 r
+  conv_2/mult_8_inst/mult_98/i_clk_r_REG79_S1/D (DFFHQX2)
+                                                          0.00       3.15 r
+  data arrival time                                                  3.15
+
+  clock i_clk (rise edge)                                 2.90       2.90
+  clock network delay (ideal)                             0.50       3.40
+  clock uncertainty                                      -0.10       3.30
+  conv_2/mult_8_inst/mult_98/i_clk_r_REG79_S1/CK (DFFHQX2)
+                                                          0.00       3.30 r
+  library setup time                                     -0.15       3.15
+  data required time                                                 3.15
+  --------------------------------------------------------------------------
+  data required time                                                 3.15
+  data arrival time                                                 -3.15
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.00
+
+
+  Startpoint: conv_0/weight_reg_reg[3][1]
+              (rising edge-triggered flip-flop clocked by i_clk)
+  Endpoint: conv_1/mult_3_inst/i_clk_r_REG92_S1
+            (rising edge-triggered flip-flop clocked by i_clk)
+  Path Group: i_clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  core               tsmc13_wl10           slow
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock i_clk (rise edge)                                 0.00       0.00
+  clock network delay (ideal)                             0.50       0.50
+  conv_0/weight_reg_reg[3][1]/CK (DFFRHQX8)               0.00       0.50 r
+  conv_0/weight_reg_reg[3][1]/Q (DFFRHQX8)                0.43       0.93 r
+  conv_1/mult_3_inst/B[1] (Convolution_3x3_2_DW02_mult_3_stage_5_DW02_mult_3_stage_23)
+                                                          0.00       0.93 r
+  conv_1/mult_3_inst/U8/Y (INVX6)                         0.22       1.15 f
+  conv_1/mult_3_inst/U98/Y (CLKXOR2X4)                    0.54       1.69 r
+  conv_1/mult_3_inst/U99/Y (NAND2X6)                      0.28       1.97 f
+  conv_1/mult_3_inst/U127/Y (OAI22X1)                     0.30       2.27 r
+  conv_1/mult_3_inst/U25/S (ADDHX1)                       0.29       2.56 f
+  conv_1/mult_3_inst/U71/S (ADDFX2)                       0.47       3.03 f
+  conv_1/mult_3_inst/i_clk_r_REG92_S1/D (DFFQX1)          0.00       3.03 f
+  data arrival time                                                  3.03
+
+  clock i_clk (rise edge)                                 2.90       2.90
+  clock network delay (ideal)                             0.50       3.40
+  clock uncertainty                                      -0.10       3.30
+  conv_1/mult_3_inst/i_clk_r_REG92_S1/CK (DFFQX1)         0.00       3.30 r
+  library setup time                                     -0.27       3.03
+  data required time                                                 3.03
+  --------------------------------------------------------------------------
+  data required time                                                 3.03
+  data arrival time                                                 -3.03
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.00
+
+
+  Startpoint: conv_0/sum_reg3_reg[0][6]
+              (rising edge-triggered flip-flop clocked by i_clk)
+  Endpoint: conv_0/total_sum_reg_reg[12]
+            (rising edge-triggered flip-flop clocked by i_clk)
+  Path Group: i_clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  core               tsmc13_wl10           slow
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock i_clk (rise edge)                                 0.00       0.00
+  clock network delay (ideal)                             0.50       0.50
+  conv_0/sum_reg3_reg[0][6]/CK (DFFRX1)                   0.00       0.50 r
+  conv_0/sum_reg3_reg[0][6]/Q (DFFRX1)                    0.63       1.13 f
+  U5597/Y (OR2X2)                                         0.35       1.48 f
+  U6484/Y (NAND2X1)                                       0.43       1.91 r
+  U10799/Y (NOR2X4)                                       0.21       2.12 f
+  U4551/Y (CLKINVX1)                                      0.27       2.39 r
+  U10956/Y (NOR2X1)                                       0.16       2.56 f
+  U10957/Y (AOI21X1)                                      0.27       2.83 r
+  U10958/Y (XOR2X1)                                       0.26       3.09 r
+  conv_0/total_sum_reg_reg[12]/D (DFFRX2)                 0.00       3.09 r
+  data arrival time                                                  3.09
+
+  clock i_clk (rise edge)                                 2.90       2.90
+  clock network delay (ideal)                             0.50       3.40
+  clock uncertainty                                      -0.10       3.30
+  conv_0/total_sum_reg_reg[12]/CK (DFFRX2)                0.00       3.30 r
+  library setup time                                     -0.21       3.09
+  data required time                                                 3.09
+  --------------------------------------------------------------------------
+  data required time                                                 3.09
+  data arrival time                                                 -3.09
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.00
+
+
+  Startpoint: conv_1/sum_reg_reg[3][10]
+              (rising edge-triggered flip-flop clocked by i_clk)
+  Endpoint: conv_1/sum_reg2_reg[1][17]
+            (rising edge-triggered flip-flop clocked by i_clk)
+  Path Group: i_clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  core               tsmc13_wl10           slow
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock i_clk (rise edge)                                 0.00       0.00
+  clock network delay (ideal)                             0.50       0.50
+  conv_1/sum_reg_reg[3][10]/CK (DFFRX1)                   0.00       0.50 r
+  conv_1/sum_reg_reg[3][10]/Q (DFFRX1)                    0.63       1.13 f
+  U4166/Y (NOR2X1)                                        0.38       1.51 r
+  U5665/Y (NOR2X1)                                        0.29       1.80 f
+  U8626/Y (AOI21X2)                                       0.45       2.25 r
+  U8630/Y (OAI21X1)                                       0.26       2.51 f
+  U5324/Y (AOI21X4)                                       0.24       2.76 r
+  U5325/Y (OAI21X2)                                       0.12       2.88 f
+  U10680/Y (XNOR2X1)                                      0.22       3.09 r
+  conv_1/sum_reg2_reg[1][17]/D (DFFRX2)                   0.00       3.09 r
+  data arrival time                                                  3.09
+
+  clock i_clk (rise edge)                                 2.90       2.90
+  clock network delay (ideal)                             0.50       3.40
+  clock uncertainty                                      -0.10       3.30
+  conv_1/sum_reg2_reg[1][17]/CK (DFFRX2)                  0.00       3.30 r
+  library setup time                                     -0.21       3.09
+  data required time                                                 3.09
+  --------------------------------------------------------------------------
+  data required time                                                 3.09
+  data arrival time                                                 -3.09
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.00
+
+
+1

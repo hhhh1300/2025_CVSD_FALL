@@ -1,0 +1,54 @@
+ 
+****************************************
+Report : area
+Design : IOTDF
+Version: U-2022.12
+Date   : Sat Nov 15 20:59:04 2025
+****************************************
+
+Library(s) Used:
+
+    slow (File: /home/raid7_2/course/cvsd/CBDK_IC_Contest/CIC/SynopsysDC/db/slow.db)
+
+Number of ports:                          188
+Number of nets:                          3025
+Number of cells:                         2844
+Number of combinational cells:           2674
+Number of sequential cells:               158
+Number of macros/black boxes:               0
+Number of buf/inv:                        288
+Number of references:                      89
+
+Combinational area:              20351.826149
+Buf/Inv area:                     1008.255584
+Noncombinational area:            5009.027237
+Macro/Black Box area:                0.000000
+Net Interconnect area:      undefined  (No wire load specified)
+
+Total cell area:                 25360.853386
+Total area:                 undefined
+
+Hierarchical area distribution
+------------------------------
+
+                                  Global cell area            Local cell area
+                                  -------------------  ----------------------------- 
+Hierarchical cell                 Absolute    Percent  Combi-      Noncombi-  Black-
+                                  Total       Total    national    national   boxes   Design
+--------------------------------  ----------  -------  ----------  ---------  ------  -----------------------------
+IOTDF                             25360.8534    100.0  20351.8261  4747.6276  0.0000  IOTDF
+clk_gate_iot_out_r_reg               23.7636      0.1      0.0000    23.7636  0.0000  SNPS_CLOCK_GATE_HIGH_IOTDF_0
+clk_gate_iot_out_r_reg_0             23.7636      0.1      0.0000    23.7636  0.0000  SNPS_CLOCK_GATE_HIGH_IOTDF_1
+clk_gate_iot_out_r_reg_1             23.7636      0.1      0.0000    23.7636  0.0000  SNPS_CLOCK_GATE_HIGH_IOTDF_2
+clk_gate_iot_out_r_reg_2             23.7636      0.1      0.0000    23.7636  0.0000  SNPS_CLOCK_GATE_HIGH_IOTDF_3
+clk_gate_iot_out_r_reg_3             23.7636      0.1      0.0000    23.7636  0.0000  SNPS_CLOCK_GATE_HIGH_IOTDF_4
+clk_gate_iot_out_r_reg_4             23.7636      0.1      0.0000    23.7636  0.0000  SNPS_CLOCK_GATE_HIGH_IOTDF_5
+clk_gate_iot_out_r_reg_5             23.7636      0.1      0.0000    23.7636  0.0000  SNPS_CLOCK_GATE_HIGH_IOTDF_7
+clk_gate_iot_out_r_reg_6             23.7636      0.1      0.0000    23.7636  0.0000  SNPS_CLOCK_GATE_HIGH_IOTDF_8
+clk_gate_iot_out_r_reg_7             23.7636      0.1      0.0000    23.7636  0.0000  SNPS_CLOCK_GATE_HIGH_IOTDF_9
+clk_gate_iot_out_r_reg_8             23.7636      0.1      0.0000    23.7636  0.0000  SNPS_CLOCK_GATE_HIGH_IOTDF_10
+clk_gate_total_data_cnt_cur_reg      23.7636      0.1      0.0000    23.7636  0.0000  SNPS_CLOCK_GATE_HIGH_IOTDF_6
+--------------------------------  ----------  -------  ----------  ---------  ------  -----------------------------
+Total                                                  20351.8261  5009.0272  0.0000
+
+1

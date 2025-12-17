@@ -1,0 +1,44 @@
+=====================================
+      HW4 feedback r14943059
+=====================================
+
+Below are your test results:
+
+Cycle Period         : 6.0
+Comment              : 0
+Total Cell Area      : 25360.85339
+Public F1            : PASS
+Public F2            : PASS
+Public F3            : PASS
+Public F4            : PASS
+Gate F1              : PASS
+Time F1              : 12312.0
+Gate F2              : PASS
+Time F2              : 12312.0
+Gate F3              : PASS
+Time F3              : 6174.0
+Gate F4              : PASS
+Time F4              : 6168.0
+Hidden F1            : PASS
+Hidden F2            : PASS
+Hidden F3            : PASS
+Hidden F4            : PASS
+Power F1             : 0.00129
+Power F2             : 0.00127
+Power F3             : 0.000779
+Power F4             : 0.00105
+Performance          : 1085562.859
+Ranking              : 16
+RTL F1 score         : 10
+RTL F2 score         : 5
+RTL F3 score         : 5
+RTL F4 score         : 10
+Gate F1 score        : 10
+Gate F2 score        : 5
+Gate F3 score        : 5
+Gate F4 score        : 10
+Hidden Score         : 10
+Performance Score    : 28
+Final Score          : 98
+If you need further clarifications, contact the TA.
+=====================================

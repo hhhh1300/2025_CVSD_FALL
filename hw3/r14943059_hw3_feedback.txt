@@ -1,0 +1,40 @@
+=====================================
+      HW3 feedback r14943059
+=====================================
+
+Below are your test results:
+
+ID                     : r14943059
+RTL_tb0_PASS           : PASS
+RTL_tb1_PASS           : PASS
+RTL_tb2_PASS           : PASS
+RTL_tb3_PASS           : PASS
+RTL_tb4_PASS           : PASS
+AREA                   : 542160.073
+GS_tb0_PASS            : PASS
+GS_tb0_TIME            : 3053 ns
+GS_tb1_PASS            : PASS
+GS_tb1_TIME            : 6304 ns
+GS_tb2_PASS            : PASS
+GS_tb2_TIME            : 6304 ns
+GS_tb3_PASS            : PASS
+GS_tb3_TIME            : 6301 ns
+GS_tb4_PASS            : PASS
+GS_tb4_TIME            : 6301 ns
+GS_tbh0_PASS           : PASS
+GS_tbh1_PASS           : PASS
+GS_tbh2_PASS           : PASS
+GS_tbh3_PASS           : PASS
+GS_tbh4_PASS           : PASS
+RTL_SIM_SCORE          : 25
+Gate_SIM_SCORE         : 35
+Gate_HIDDEN_SCORE      : 10
+Performance            : 13668234952
+RANK                   : 15
+RANK_SCORE             : 30
+penalty                : 0
+Note                   : 
+Total Score            : 100
+
+If you need further clarifications, contact the TA.
+=====================================

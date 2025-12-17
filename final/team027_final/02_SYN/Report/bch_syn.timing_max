@@ -1,0 +1,616 @@
+Information: Updating design information... (UID-85)
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 15
+Design : bch
+Version: U-2022.12
+Date   : Mon Dec 15 19:48:06 2025
+****************************************
+
+Operating Conditions: slow   Library: slow
+Wire Load Model Mode: top
+
+  Startpoint: rstn (input port clocked by clk)
+  Endpoint: clk_gate_mem_bank_0_reg[16]/latch
+            (gating element for clock clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  bch                tsmc13_wl10           slow
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    2.00       2.00 r
+  rstn (in)                                               0.03       2.03 r
+  U8742/Y (BUFX20)                                        0.16       2.19 r
+  U6369/Y (AND2X8)                                        0.21       2.40 r
+  U10610/Y (NAND3X6)                                      0.21       2.61 f
+  U4745/Y (BUFX12)                                        0.21       2.82 f
+  U4690/Y (OAI21XL)                                       0.48       3.30 r
+  U4519/Y (CLKBUFX8)                                      0.47       3.77 r
+  clk_gate_mem_bank_0_reg[16]/EN (SNPS_CLOCK_GATE_HIGH_bch_1813)
+                                                          0.00       3.77 r
+  clk_gate_mem_bank_0_reg[16]/latch/E (TLATNCAX2)         0.00       3.77 r
+  data arrival time                                                  3.77
+
+  clock clk (rise edge)                                   4.00       4.00
+  clock network delay (ideal)                             0.00       4.00
+  clock uncertainty                                      -0.10       3.90
+  clk_gate_mem_bank_0_reg[16]/latch/CK (TLATNCAX2)        0.00       3.90 r
+  clock gating setup time                                -0.13       3.77
+  data required time                                                 3.77
+  --------------------------------------------------------------------------
+  data required time                                                 3.77
+  data arrival time                                                 -3.77
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.00
+
+
+  Startpoint: rstn (input port clocked by clk)
+  Endpoint: clk_gate_mem_bank_0_reg[16]_0/latch
+            (gating element for clock clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  bch                tsmc13_wl10           slow
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    2.00       2.00 r
+  rstn (in)                                               0.03       2.03 r
+  U8742/Y (BUFX20)                                        0.16       2.19 r
+  U6369/Y (AND2X8)                                        0.21       2.40 r
+  U10610/Y (NAND3X6)                                      0.21       2.61 f
+  U4745/Y (BUFX12)                                        0.21       2.82 f
+  U4690/Y (OAI21XL)                                       0.48       3.30 r
+  U4519/Y (CLKBUFX8)                                      0.47       3.77 r
+  clk_gate_mem_bank_0_reg[16]_0/EN (SNPS_CLOCK_GATE_HIGH_bch_1864)
+                                                          0.00       3.77 r
+  clk_gate_mem_bank_0_reg[16]_0/latch/E (TLATNCAX2)       0.00       3.77 r
+  data arrival time                                                  3.77
+
+  clock clk (rise edge)                                   4.00       4.00
+  clock network delay (ideal)                             0.00       4.00
+  clock uncertainty                                      -0.10       3.90
+  clk_gate_mem_bank_0_reg[16]_0/latch/CK (TLATNCAX2)      0.00       3.90 r
+  clock gating setup time                                -0.13       3.77
+  data required time                                                 3.77
+  --------------------------------------------------------------------------
+  data required time                                                 3.77
+  data arrival time                                                 -3.77
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.00
+
+
+  Startpoint: rstn (input port clocked by clk)
+  Endpoint: clk_gate_mem_bank_0_reg[16]_1/latch
+            (gating element for clock clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  bch                tsmc13_wl10           slow
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    2.00       2.00 r
+  rstn (in)                                               0.03       2.03 r
+  U8742/Y (BUFX20)                                        0.16       2.19 r
+  U6369/Y (AND2X8)                                        0.21       2.40 r
+  U10610/Y (NAND3X6)                                      0.21       2.61 f
+  U4745/Y (BUFX12)                                        0.21       2.82 f
+  U4690/Y (OAI21XL)                                       0.48       3.30 r
+  U4519/Y (CLKBUFX8)                                      0.47       3.77 r
+  clk_gate_mem_bank_0_reg[16]_1/EN (SNPS_CLOCK_GATE_HIGH_bch_1865)
+                                                          0.00       3.77 r
+  clk_gate_mem_bank_0_reg[16]_1/latch/E (TLATNCAX2)       0.00       3.77 r
+  data arrival time                                                  3.77
+
+  clock clk (rise edge)                                   4.00       4.00
+  clock network delay (ideal)                             0.00       4.00
+  clock uncertainty                                      -0.10       3.90
+  clk_gate_mem_bank_0_reg[16]_1/latch/CK (TLATNCAX2)      0.00       3.90 r
+  clock gating setup time                                -0.13       3.77
+  data required time                                                 3.77
+  --------------------------------------------------------------------------
+  data required time                                                 3.77
+  data arrival time                                                 -3.77
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.00
+
+
+  Startpoint: rstn (input port clocked by clk)
+  Endpoint: clk_gate_mem_bank_0_reg[16]_2/latch
+            (gating element for clock clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  bch                tsmc13_wl10           slow
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    2.00       2.00 r
+  rstn (in)                                               0.03       2.03 r
+  U8742/Y (BUFX20)                                        0.16       2.19 r
+  U6369/Y (AND2X8)                                        0.21       2.40 r
+  U10610/Y (NAND3X6)                                      0.21       2.61 f
+  U4745/Y (BUFX12)                                        0.21       2.82 f
+  U4690/Y (OAI21XL)                                       0.48       3.30 r
+  U4519/Y (CLKBUFX8)                                      0.47       3.77 r
+  clk_gate_mem_bank_0_reg[16]_2/EN (SNPS_CLOCK_GATE_HIGH_bch_1866)
+                                                          0.00       3.77 r
+  clk_gate_mem_bank_0_reg[16]_2/latch/E (TLATNCAX2)       0.00       3.77 r
+  data arrival time                                                  3.77
+
+  clock clk (rise edge)                                   4.00       4.00
+  clock network delay (ideal)                             0.00       4.00
+  clock uncertainty                                      -0.10       3.90
+  clk_gate_mem_bank_0_reg[16]_2/latch/CK (TLATNCAX2)      0.00       3.90 r
+  clock gating setup time                                -0.13       3.77
+  data required time                                                 3.77
+  --------------------------------------------------------------------------
+  data required time                                                 3.77
+  data arrival time                                                 -3.77
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.00
+
+
+  Startpoint: rstn (input port clocked by clk)
+  Endpoint: clk_gate_mem_bank_0_reg[16]_3/latch
+            (gating element for clock clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  bch                tsmc13_wl10           slow
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    2.00       2.00 r
+  rstn (in)                                               0.03       2.03 r
+  U8742/Y (BUFX20)                                        0.16       2.19 r
+  U6369/Y (AND2X8)                                        0.21       2.40 r
+  U10610/Y (NAND3X6)                                      0.21       2.61 f
+  U4745/Y (BUFX12)                                        0.21       2.82 f
+  U4690/Y (OAI21XL)                                       0.48       3.30 r
+  U4519/Y (CLKBUFX8)                                      0.47       3.77 r
+  clk_gate_mem_bank_0_reg[16]_3/EN (SNPS_CLOCK_GATE_HIGH_bch_1867)
+                                                          0.00       3.77 r
+  clk_gate_mem_bank_0_reg[16]_3/latch/E (TLATNCAX2)       0.00       3.77 r
+  data arrival time                                                  3.77
+
+  clock clk (rise edge)                                   4.00       4.00
+  clock network delay (ideal)                             0.00       4.00
+  clock uncertainty                                      -0.10       3.90
+  clk_gate_mem_bank_0_reg[16]_3/latch/CK (TLATNCAX2)      0.00       3.90 r
+  clock gating setup time                                -0.13       3.77
+  data required time                                                 3.77
+  --------------------------------------------------------------------------
+  data required time                                                 3.77
+  data arrival time                                                 -3.77
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.00
+
+
+  Startpoint: rstn (input port clocked by clk)
+  Endpoint: clk_gate_mem_bank_0_reg[16]_4/latch
+            (gating element for clock clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  bch                tsmc13_wl10           slow
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    2.00       2.00 r
+  rstn (in)                                               0.03       2.03 r
+  U8742/Y (BUFX20)                                        0.16       2.19 r
+  U6369/Y (AND2X8)                                        0.21       2.40 r
+  U10610/Y (NAND3X6)                                      0.21       2.61 f
+  U4745/Y (BUFX12)                                        0.21       2.82 f
+  U4690/Y (OAI21XL)                                       0.48       3.30 r
+  U4519/Y (CLKBUFX8)                                      0.47       3.77 r
+  clk_gate_mem_bank_0_reg[16]_4/EN (SNPS_CLOCK_GATE_HIGH_bch_1868)
+                                                          0.00       3.77 r
+  clk_gate_mem_bank_0_reg[16]_4/latch/E (TLATNCAX2)       0.00       3.77 r
+  data arrival time                                                  3.77
+
+  clock clk (rise edge)                                   4.00       4.00
+  clock network delay (ideal)                             0.00       4.00
+  clock uncertainty                                      -0.10       3.90
+  clk_gate_mem_bank_0_reg[16]_4/latch/CK (TLATNCAX2)      0.00       3.90 r
+  clock gating setup time                                -0.13       3.77
+  data required time                                                 3.77
+  --------------------------------------------------------------------------
+  data required time                                                 3.77
+  data arrival time                                                 -3.77
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.00
+
+
+  Startpoint: rstn (input port clocked by clk)
+  Endpoint: clk_gate_mem_bank_0_reg[16]_5/latch
+            (gating element for clock clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  bch                tsmc13_wl10           slow
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    2.00       2.00 r
+  rstn (in)                                               0.03       2.03 r
+  U8742/Y (BUFX20)                                        0.16       2.19 r
+  U6369/Y (AND2X8)                                        0.21       2.40 r
+  U10610/Y (NAND3X6)                                      0.21       2.61 f
+  U4745/Y (BUFX12)                                        0.21       2.82 f
+  U4690/Y (OAI21XL)                                       0.48       3.30 r
+  U4519/Y (CLKBUFX8)                                      0.47       3.77 r
+  clk_gate_mem_bank_0_reg[16]_5/EN (SNPS_CLOCK_GATE_HIGH_bch_1869)
+                                                          0.00       3.77 r
+  clk_gate_mem_bank_0_reg[16]_5/latch/E (TLATNCAX2)       0.00       3.77 r
+  data arrival time                                                  3.77
+
+  clock clk (rise edge)                                   4.00       4.00
+  clock network delay (ideal)                             0.00       4.00
+  clock uncertainty                                      -0.10       3.90
+  clk_gate_mem_bank_0_reg[16]_5/latch/CK (TLATNCAX2)      0.00       3.90 r
+  clock gating setup time                                -0.13       3.77
+  data required time                                                 3.77
+  --------------------------------------------------------------------------
+  data required time                                                 3.77
+  data arrival time                                                 -3.77
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.00
+
+
+  Startpoint: rstn (input port clocked by clk)
+  Endpoint: clk_gate_mem_bank_0_reg[16]_6/latch
+            (gating element for clock clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  bch                tsmc13_wl10           slow
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    2.00       2.00 r
+  rstn (in)                                               0.03       2.03 r
+  U8742/Y (BUFX20)                                        0.16       2.19 r
+  U6369/Y (AND2X8)                                        0.21       2.40 r
+  U10610/Y (NAND3X6)                                      0.21       2.61 f
+  U4745/Y (BUFX12)                                        0.21       2.82 f
+  U4690/Y (OAI21XL)                                       0.48       3.30 r
+  U4519/Y (CLKBUFX8)                                      0.47       3.77 r
+  clk_gate_mem_bank_0_reg[16]_6/EN (SNPS_CLOCK_GATE_HIGH_bch_1870)
+                                                          0.00       3.77 r
+  clk_gate_mem_bank_0_reg[16]_6/latch/E (TLATNCAX2)       0.00       3.77 r
+  data arrival time                                                  3.77
+
+  clock clk (rise edge)                                   4.00       4.00
+  clock network delay (ideal)                             0.00       4.00
+  clock uncertainty                                      -0.10       3.90
+  clk_gate_mem_bank_0_reg[16]_6/latch/CK (TLATNCAX2)      0.00       3.90 r
+  clock gating setup time                                -0.13       3.77
+  data required time                                                 3.77
+  --------------------------------------------------------------------------
+  data required time                                                 3.77
+  data arrival time                                                 -3.77
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.00
+
+
+  Startpoint: rstn (input port clocked by clk)
+  Endpoint: clk_gate_mem_bank_0_reg[16]_7/latch
+            (gating element for clock clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  bch                tsmc13_wl10           slow
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    2.00       2.00 r
+  rstn (in)                                               0.03       2.03 r
+  U8742/Y (BUFX20)                                        0.16       2.19 r
+  U6369/Y (AND2X8)                                        0.21       2.40 r
+  U10610/Y (NAND3X6)                                      0.21       2.61 f
+  U4745/Y (BUFX12)                                        0.21       2.82 f
+  U4690/Y (OAI21XL)                                       0.48       3.30 r
+  U4519/Y (CLKBUFX8)                                      0.47       3.77 r
+  clk_gate_mem_bank_0_reg[16]_7/EN (SNPS_CLOCK_GATE_HIGH_bch_1871)
+                                                          0.00       3.77 r
+  clk_gate_mem_bank_0_reg[16]_7/latch/E (TLATNCAX2)       0.00       3.77 r
+  data arrival time                                                  3.77
+
+  clock clk (rise edge)                                   4.00       4.00
+  clock network delay (ideal)                             0.00       4.00
+  clock uncertainty                                      -0.10       3.90
+  clk_gate_mem_bank_0_reg[16]_7/latch/CK (TLATNCAX2)      0.00       3.90 r
+  clock gating setup time                                -0.13       3.77
+  data required time                                                 3.77
+  --------------------------------------------------------------------------
+  data required time                                                 3.77
+  data arrival time                                                 -3.77
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.00
+
+
+  Startpoint: rstn (input port clocked by clk)
+  Endpoint: clk_gate_mem_bank_0_reg[16]_8/latch
+            (gating element for clock clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  bch                tsmc13_wl10           slow
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    2.00       2.00 r
+  rstn (in)                                               0.03       2.03 r
+  U8742/Y (BUFX20)                                        0.16       2.19 r
+  U6369/Y (AND2X8)                                        0.21       2.40 r
+  U10610/Y (NAND3X6)                                      0.21       2.61 f
+  U4745/Y (BUFX12)                                        0.21       2.82 f
+  U4690/Y (OAI21XL)                                       0.48       3.30 r
+  U4519/Y (CLKBUFX8)                                      0.47       3.77 r
+  clk_gate_mem_bank_0_reg[16]_8/EN (SNPS_CLOCK_GATE_HIGH_bch_1872)
+                                                          0.00       3.77 r
+  clk_gate_mem_bank_0_reg[16]_8/latch/E (TLATNCAX2)       0.00       3.77 r
+  data arrival time                                                  3.77
+
+  clock clk (rise edge)                                   4.00       4.00
+  clock network delay (ideal)                             0.00       4.00
+  clock uncertainty                                      -0.10       3.90
+  clk_gate_mem_bank_0_reg[16]_8/latch/CK (TLATNCAX2)      0.00       3.90 r
+  clock gating setup time                                -0.13       3.77
+  data required time                                                 3.77
+  --------------------------------------------------------------------------
+  data required time                                                 3.77
+  data arrival time                                                 -3.77
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.00
+
+
+  Startpoint: rstn (input port clocked by clk)
+  Endpoint: clk_gate_mem_bank_0_reg[16]_9/latch
+            (gating element for clock clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  bch                tsmc13_wl10           slow
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    2.00       2.00 r
+  rstn (in)                                               0.03       2.03 r
+  U8742/Y (BUFX20)                                        0.16       2.19 r
+  U6369/Y (AND2X8)                                        0.21       2.40 r
+  U10610/Y (NAND3X6)                                      0.21       2.61 f
+  U4745/Y (BUFX12)                                        0.21       2.82 f
+  U4690/Y (OAI21XL)                                       0.48       3.30 r
+  U4519/Y (CLKBUFX8)                                      0.47       3.77 r
+  clk_gate_mem_bank_0_reg[16]_9/EN (SNPS_CLOCK_GATE_HIGH_bch_1873)
+                                                          0.00       3.77 r
+  clk_gate_mem_bank_0_reg[16]_9/latch/E (TLATNCAX2)       0.00       3.77 r
+  data arrival time                                                  3.77
+
+  clock clk (rise edge)                                   4.00       4.00
+  clock network delay (ideal)                             0.00       4.00
+  clock uncertainty                                      -0.10       3.90
+  clk_gate_mem_bank_0_reg[16]_9/latch/CK (TLATNCAX2)      0.00       3.90 r
+  clock gating setup time                                -0.13       3.77
+  data required time                                                 3.77
+  --------------------------------------------------------------------------
+  data required time                                                 3.77
+  data arrival time                                                 -3.77
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.00
+
+
+  Startpoint: rstn (input port clocked by clk)
+  Endpoint: clk_gate_mem_bank_0_reg[16]_10/latch
+            (gating element for clock clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  bch                tsmc13_wl10           slow
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    2.00       2.00 r
+  rstn (in)                                               0.03       2.03 r
+  U8742/Y (BUFX20)                                        0.16       2.19 r
+  U6369/Y (AND2X8)                                        0.21       2.40 r
+  U10610/Y (NAND3X6)                                      0.21       2.61 f
+  U4745/Y (BUFX12)                                        0.21       2.82 f
+  U4690/Y (OAI21XL)                                       0.48       3.30 r
+  U4519/Y (CLKBUFX8)                                      0.47       3.77 r
+  clk_gate_mem_bank_0_reg[16]_10/EN (SNPS_CLOCK_GATE_HIGH_bch_1874)
+                                                          0.00       3.77 r
+  clk_gate_mem_bank_0_reg[16]_10/latch/E (TLATNCAX2)      0.00       3.77 r
+  data arrival time                                                  3.77
+
+  clock clk (rise edge)                                   4.00       4.00
+  clock network delay (ideal)                             0.00       4.00
+  clock uncertainty                                      -0.10       3.90
+  clk_gate_mem_bank_0_reg[16]_10/latch/CK (TLATNCAX2)     0.00       3.90 r
+  clock gating setup time                                -0.13       3.77
+  data required time                                                 3.77
+  --------------------------------------------------------------------------
+  data required time                                                 3.77
+  data arrival time                                                 -3.77
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.00
+
+
+  Startpoint: rstn (input port clocked by clk)
+  Endpoint: clk_gate_mem_bank_0_reg[16]_11/latch
+            (gating element for clock clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  bch                tsmc13_wl10           slow
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    2.00       2.00 r
+  rstn (in)                                               0.03       2.03 r
+  U8742/Y (BUFX20)                                        0.16       2.19 r
+  U6369/Y (AND2X8)                                        0.21       2.40 r
+  U10610/Y (NAND3X6)                                      0.21       2.61 f
+  U4745/Y (BUFX12)                                        0.21       2.82 f
+  U4690/Y (OAI21XL)                                       0.48       3.30 r
+  U4519/Y (CLKBUFX8)                                      0.47       3.77 r
+  clk_gate_mem_bank_0_reg[16]_11/EN (SNPS_CLOCK_GATE_HIGH_bch_1875)
+                                                          0.00       3.77 r
+  clk_gate_mem_bank_0_reg[16]_11/latch/E (TLATNCAX2)      0.00       3.77 r
+  data arrival time                                                  3.77
+
+  clock clk (rise edge)                                   4.00       4.00
+  clock network delay (ideal)                             0.00       4.00
+  clock uncertainty                                      -0.10       3.90
+  clk_gate_mem_bank_0_reg[16]_11/latch/CK (TLATNCAX2)     0.00       3.90 r
+  clock gating setup time                                -0.13       3.77
+  data required time                                                 3.77
+  --------------------------------------------------------------------------
+  data required time                                                 3.77
+  data arrival time                                                 -3.77
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.00
+
+
+  Startpoint: rstn (input port clocked by clk)
+  Endpoint: clk_gate_mem_bank_0_reg[16]_12/latch
+            (gating element for clock clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  bch                tsmc13_wl10           slow
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    2.00       2.00 r
+  rstn (in)                                               0.03       2.03 r
+  U8742/Y (BUFX20)                                        0.16       2.19 r
+  U6369/Y (AND2X8)                                        0.21       2.40 r
+  U10610/Y (NAND3X6)                                      0.21       2.61 f
+  U4745/Y (BUFX12)                                        0.21       2.82 f
+  U4690/Y (OAI21XL)                                       0.48       3.30 r
+  U4519/Y (CLKBUFX8)                                      0.47       3.77 r
+  clk_gate_mem_bank_0_reg[16]_12/EN (SNPS_CLOCK_GATE_HIGH_bch_1876)
+                                                          0.00       3.77 r
+  clk_gate_mem_bank_0_reg[16]_12/latch/E (TLATNCAX2)      0.00       3.77 r
+  data arrival time                                                  3.77
+
+  clock clk (rise edge)                                   4.00       4.00
+  clock network delay (ideal)                             0.00       4.00
+  clock uncertainty                                      -0.10       3.90
+  clk_gate_mem_bank_0_reg[16]_12/latch/CK (TLATNCAX2)     0.00       3.90 r
+  clock gating setup time                                -0.13       3.77
+  data required time                                                 3.77
+  --------------------------------------------------------------------------
+  data required time                                                 3.77
+  data arrival time                                                 -3.77
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.00
+
+
+  Startpoint: rstn (input port clocked by clk)
+  Endpoint: clk_gate_mem_bank_0_reg[16]_13/latch
+            (gating element for clock clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  bch                tsmc13_wl10           slow
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    2.00       2.00 r
+  rstn (in)                                               0.03       2.03 r
+  U8742/Y (BUFX20)                                        0.16       2.19 r
+  U6369/Y (AND2X8)                                        0.21       2.40 r
+  U10610/Y (NAND3X6)                                      0.21       2.61 f
+  U4745/Y (BUFX12)                                        0.21       2.82 f
+  U4690/Y (OAI21XL)                                       0.48       3.30 r
+  U4519/Y (CLKBUFX8)                                      0.47       3.77 r
+  clk_gate_mem_bank_0_reg[16]_13/EN (SNPS_CLOCK_GATE_HIGH_bch_1878)
+                                                          0.00       3.77 r
+  clk_gate_mem_bank_0_reg[16]_13/latch/E (TLATNCAX2)      0.00       3.77 r
+  data arrival time                                                  3.77
+
+  clock clk (rise edge)                                   4.00       4.00
+  clock network delay (ideal)                             0.00       4.00
+  clock uncertainty                                      -0.10       3.90
+  clk_gate_mem_bank_0_reg[16]_13/latch/CK (TLATNCAX2)     0.00       3.90 r
+  clock gating setup time                                -0.13       3.77
+  data required time                                                 3.77
+  --------------------------------------------------------------------------
+  data required time                                                 3.77
+  data arrival time                                                 -3.77
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.00
+
+
+1
