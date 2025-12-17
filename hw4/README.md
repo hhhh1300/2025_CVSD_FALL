@@ -9,6 +9,19 @@ The design supports three main functions selectable via `fn_sel`:
 2.  **CRC Generation** (`F3`): Cyclic Redundancy Check with polynomial $x^3 + x^2 + 1$.
 3.  **Sorting** (`F4`): Sorting of 128-bit data (16 bytes).
 
+## Interface
+
+| Signal Name | Direction | Width | Description |
+| :--- | :--- | :--- | :--- |
+| **clk** | Input | 1 | System Clock |
+| **rst** | Input | 1 | Active-High Reset |
+| **in_en** | Input | 1 | Input Enable |
+| **iot_in** | Input | 8 | Input Data (Byte) |
+| **fn_sel** | Input | 3 | Function Select (001: Enc, 010: Dec, 011: CRC, 100: Sort) |
+| **busy** | Output | 1 | System Busy |
+| **valid** | Output | 1 | Output Valid |
+| **iot_out** | Output | 128 | Output Data |
+
 ## Optimizations
 
 1.  **Iterative DES Architecture**:
@@ -20,6 +33,7 @@ The design supports three main functions selectable via `fn_sel`:
 
 3.  **On-the-Fly Sorting**:
     - Implemented **Binary Insertion Sort** to process data as it arrives. This "sort-as-you-go" strategy hides the sorting latency within the data input cycles, allowing the result to be ready immediately after the last byte is received.
+
 
 ## Directory Structure
 

@@ -13,6 +13,20 @@ The decoder supports two decoding modes:
 1.  **Hard-Decision Decoding**
 2.  **Soft-Decision Decoding** (Chase Algorithm)
 
+## Interface
+
+| Signal Name | Direction | Width | Description |
+| :--- | :--- | :--- | :--- |
+| **clk** | Input | 1 | System Clock |
+| **rstn** | Input | 1 | Active-Low Reset |
+| **mode** | Input | 1 | Decoding Mode (0: Hard, 1: Soft) |
+| **code** | Input | 2 | BCH Code Select |
+| **set** | Input | 1 | Configuration Set Enable |
+| **idata** | Input | 64 | Input Data |
+| **ready** | Output | 1 | System Ready |
+| **finish** | Output | 1 | Decoding Finished |
+| **odata** | Output | 10 | Output Data (Error Location) |
+
 ## I. Architecture & Algorithms
 
 ### 1. Banked Memory Architecture
@@ -76,6 +90,7 @@ A dedicated hardware pipeline supports soft-decision decoding by identifying the
 
 - **Speed**: 250 MHz frequency meets high-throughput requirements, enabled by Split-Chain Chien search and deep pipelining.
 - **Power**: **25.6 mW** dynamic power, achieved through **Aggressive Clock Gating** (disabling inactive modules like Chien Search during Syndrome calculation) and algorithmic optimizations in the Winner Decision Unit.
+
 
 ## Directory Structure
 

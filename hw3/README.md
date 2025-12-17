@@ -11,6 +11,20 @@ The design processes a 64x64 input image stored in SRAM. It first detects specif
 - **Convolution**: 3x3 Convolution with configurable kernel, stride, and dilation.
 - **Image Size**: 64x64 pixels (8 bits per pixel).
 
+## Interface
+
+| Signal Name | Direction | Width | Description |
+| :--- | :--- | :--- | :--- |
+| **i_clk** | Input | 1 | System Clock |
+| **i_rst_n** | Input | 1 | Active-Low Reset |
+| **i_in_valid** | Input | 1 | Input Data Valid |
+| **i_in_data** | Input | 32 | Input Pixel Data |
+| **o_in_ready** | Output | 1 | Ready for Input |
+| **o_out_data1~4** | Output | 8 | Output Pixel Data (Parallel) |
+| **o_out_addr1~4** | Output | 12 | Output Memory Address (Parallel) |
+| **o_out_valid1~4** | Output | 1 | Output Valid (Parallel) |
+| **o_exe_finish** | Output | 1 | Execution Finished |
+
 ## Optimizations
 
 This design incorporates several architectural optimizations to achieve high performance:
@@ -29,6 +43,7 @@ This design incorporates several architectural optimizations to achieve high per
 
 5.  **Pipelining**:
     - Implemented **pipeline stages** within the Convolution units to break down critical paths and improve maximum operating frequency.
+
 
 ## Directory Structure
 
