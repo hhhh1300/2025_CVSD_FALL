@@ -45,11 +45,8 @@ The course covers digital system design, verification, synthesis, and physical d
 
 ### [Project Link](final/team027_final/README.md)
 
-- **Goal**: High-performance BCH Decoder for NAND Flash Error Correction.
+- **Goal**: High-performance BCH Decoder.
 - **Specs**: Supports **(63, 51)**, **(255, 239)**, and **(1023, 983)** BCH codes.
-- **Comparison**:
-    - **Architecture**: Transitioned to a **Banked Memory Architecture** (~51% area reduction).
-    - **Power**: **25.6 mW** (Dynamic), achieved via aggressive clock gating and algorithmic optimizations in the Soft-Decision unit.
 - **Layout**:
 
 ![Layout](final/team027_final/images/layout.png)
